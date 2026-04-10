@@ -1,0 +1,1 @@
+export { default as useDivisas } from './useDivisas'
